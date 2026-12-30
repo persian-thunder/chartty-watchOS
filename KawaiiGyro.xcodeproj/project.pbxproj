@@ -1,0 +1,323 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1BD0597CC4A93535F062693C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 36EA0595706D1CC82AEEBEB2 /* Assets.xcassets */; };
+		34C63FBA759386887306F37A /* KawaiiGyroApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FCDF47AD87A33638A30CA25 /* KawaiiGyroApp.swift */; };
+		743F449AA64E42CC4633F1C4 /* ShaderScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEEBF431A7D73666A4BAFFCE /* ShaderScene.swift */; };
+		79FDE4B2A7D5134506C41F81 /* ShaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79B1229EF0983898CAC95AEC /* ShaderView.swift */; };
+		B26067610577B18CB246ECF8 /* CharttyModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12FCF3ECCB1957722F970C54 /* CharttyModel.swift */; };
+		EF39255D406C1B7850B54555 /* MotionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8738CE1714EBEDBD5AD02F9A /* MotionManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		12FCF3ECCB1957722F970C54 /* CharttyModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharttyModel.swift; sourceTree = "<group>"; };
+		1A6B3C914D0E7BFEDB52724A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		36EA0595706D1CC82AEEBEB2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5FCDF47AD87A33638A30CA25 /* KawaiiGyroApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KawaiiGyroApp.swift; sourceTree = "<group>"; };
+		79B1229EF0983898CAC95AEC /* ShaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShaderView.swift; sourceTree = "<group>"; };
+		817F6BB3EB708F8B6274C1BB /* KawaiiGyro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KawaiiGyro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8738CE1714EBEDBD5AD02F9A /* MotionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionManager.swift; sourceTree = "<group>"; };
+		CEEBF431A7D73666A4BAFFCE /* ShaderScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShaderScene.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		017F40EE2BEE11FE737D2C00 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				817F6BB3EB708F8B6274C1BB /* KawaiiGyro.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B8A4225C63F469BC14CC667A = {
+			isa = PBXGroup;
+			children = (
+				FBF259A9712C7B8C9AB9E3B9 /* KawaiiGyro */,
+				017F40EE2BEE11FE737D2C00 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FBF259A9712C7B8C9AB9E3B9 /* KawaiiGyro */ = {
+			isa = PBXGroup;
+			children = (
+				36EA0595706D1CC82AEEBEB2 /* Assets.xcassets */,
+				12FCF3ECCB1957722F970C54 /* CharttyModel.swift */,
+				1A6B3C914D0E7BFEDB52724A /* Info.plist */,
+				5FCDF47AD87A33638A30CA25 /* KawaiiGyroApp.swift */,
+				8738CE1714EBEDBD5AD02F9A /* MotionManager.swift */,
+				CEEBF431A7D73666A4BAFFCE /* ShaderScene.swift */,
+				79B1229EF0983898CAC95AEC /* ShaderView.swift */,
+			);
+			path = KawaiiGyro;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4C54AE49EFFDF837F440DC5F /* KawaiiGyro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 985B90CD4A06C841D45F3FEA /* Build configuration list for PBXNativeTarget "KawaiiGyro" */;
+			buildPhases = (
+				585D4A5A3706A7D1AFCD1EEC /* Sources */,
+				B654B75E42E09B8DF66AF008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KawaiiGyro;
+			packageProductDependencies = (
+			);
+			productName = KawaiiGyro;
+			productReference = 817F6BB3EB708F8B6274C1BB /* KawaiiGyro.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8F1A497744711B7C039C1BD1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					4C54AE49EFFDF837F440DC5F = {
+						DevelopmentTeam = LSXAPRVS2P;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = BD905CF1D758A1930B6A5A33 /* Build configuration list for PBXProject "KawaiiGyro" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B8A4225C63F469BC14CC667A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 017F40EE2BEE11FE737D2C00 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4C54AE49EFFDF837F440DC5F /* KawaiiGyro */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B654B75E42E09B8DF66AF008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1BD0597CC4A93535F062693C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		585D4A5A3706A7D1AFCD1EEC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B26067610577B18CB246ECF8 /* CharttyModel.swift in Sources */,
+				34C63FBA759386887306F37A /* KawaiiGyroApp.swift in Sources */,
+				EF39255D406C1B7850B54555 /* MotionManager.swift in Sources */,
+				743F449AA64E42CC4633F1C4 /* ShaderScene.swift in Sources */,
+				79FDE4B2A7D5134506C41F81 /* ShaderView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2631154928927AD994192156 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		6D340CC1863CD93575CD80BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = LSXAPRVS2P;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = KawaiiGyro/Info.plist;
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = world.entroplay.KawaiiGyro;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		8E8C7517047456B971BEF034 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		D5F72448E751963E640A1C89 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = LSXAPRVS2P;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = KawaiiGyro/Info.plist;
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = world.entroplay.KawaiiGyro;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		985B90CD4A06C841D45F3FEA /* Build configuration list for PBXNativeTarget "KawaiiGyro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D340CC1863CD93575CD80BF /* Debug */,
+				D5F72448E751963E640A1C89 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BD905CF1D758A1930B6A5A33 /* Build configuration list for PBXProject "KawaiiGyro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E8C7517047456B971BEF034 /* Debug */,
+				2631154928927AD994192156 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8F1A497744711B7C039C1BD1 /* Project object */;
+}

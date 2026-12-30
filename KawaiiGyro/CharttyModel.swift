@@ -17,9 +17,27 @@ struct Palette {
 
 // pallette builder mapping
 extension Palette {
-    
+    init(_ name: String, _ f: (Double) -> Color) {
+        self.name = name
+        self.lut = (0..<32).map { f(Double($0) / 31)}
+    }
 }
 
+// gradient stops
+func gradient(_ stops: [(Double, Double, Double)], _ n: Double) -> Color {
+    let seg = Double(stops.count -1)
+    let pos = n * seg
+    let low = min(Int(pos), stops.count - 2)
+    let t = pos - Double(low)
+    let a = stops[low], b = stops[low + 1]
+    return Color(red:   (a.0 + (b.0 - a.0) * t) / 255,
+                 green: (a.1 + (b.1 - a.1) * t) / 255,
+                 blue:  (a.2 + (b.2 - a.2) * t) / 255)
+}
+
+// palettes
+Palette("lava") { gradient([(0,0,0), (120,0,0), (255, 160, 0), (255,255,255)], $0) }
+// add more...
 
 // char arrays
 let charsets: [[Character]] = [

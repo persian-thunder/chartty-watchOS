@@ -25,7 +25,7 @@ extension Palette {
 
 // gradient stops
 func gradient(_ stops: [(Double, Double, Double)], _ n: Double) -> Color {
-    let seg = Double(stops.count -1)
+    let seg = Double(stops.count - 1 )
     let pos = n * seg
     let low = min(Int(pos), stops.count - 2)
     let t = pos - Double(low)
@@ -36,7 +36,7 @@ func gradient(_ stops: [(Double, Double, Double)], _ n: Double) -> Color {
 }
 
 // palettes
-Palette("lava") { gradient([(0,0,0), (120,0,0), (255, 160, 0), (255,255,255)], $0) }
+let lava Palette("lava") { gradient([(0,0,0), (120,0,0), (255, 160, 0), (255,255,255)], $0) }
 // add more...
 
 // char arrays

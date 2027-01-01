@@ -37,8 +37,8 @@ func gradient(_ stops: [(Double, Double, Double)], _ n: Double) -> Color {
 
 // palettes
 let palettes: [Palette] = [
-    Palette("lava") { gradient([0,0,0), (120,0,0), (255, 160, 0), (255,255,255)], $0) }
-    Palette("acid") { Color(hue: 0.25 + 0.12 * sin($0 * .pi * 4), saturation: 1, brightness: 0.2 + 0.8 * $0) }
+    Palette("lava") { gradient([(0,0,0), (120,0,0), (255, 160, 0), (255,255,255)], $0) },
+    Palette("acid") { Color(hue: 0.25 + 0.12 * sin($0 * .pi * 4), saturation: 1, brightness: 0.2 + 0.8 * $0) },
     Palette("plasma") { n in
         Color(red:   0.5 + 0.5 * sin(n * .pi * 2),
               green: 0.5 + 0.5 * sin(n * .pi * 2 + 2.094),

@@ -1,5 +1,4 @@
 // chartty on my mf watch
-
 import SwiftUI
 typealias Shader = (_ x: Double, _ y: Double, _ t: Double, _ cols: Double, _ rows: Double) -> (v: Double, c: Double) // left input, right output
 
@@ -14,6 +13,12 @@ struct Palette {
     let name: String
     let lut: [Color] //lookup table
 }
+
+struct Cell {
+    var char: Int // index into current charset
+    var color: Int // index into palette lookup 0..31
+}
+
 
 // pallette builder mapping
 extension Palette {
@@ -61,3 +66,16 @@ let acid = Preset(name: "acid", shader: {x, y, t, cols, rows in
     return (v, v)
 })
 // add more later...
+
+func sample(_ preset: Preset, t: Double, cols: Int, rows: Int, charCount: Int) -> [[Cell]] {
+    let n = charCount - 1 // charCount is length of chars ramp
+    var grid: [[Cell]] = [] // 2D array, empty
+    grid.reserveCapacity(rows) // avoid reallocation, reserve upfroont 
+    for y in 0..<rows {
+        var row: [Cell] = []
+        row.reserveCapacity(cols)
+        for x in 0..<cols {
+            
+        }
+    }
+}
